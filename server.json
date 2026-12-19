@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.4kcine/catalog",
+  "title": "4Kcine Catalog",
+  "description": "Verify 4K, Dolby Vision, Atmos, and audio/subtitle specs per release row. 20 free reads/day.",
+  "version": "1.0.1",
+  "websiteUrl": "https://4kcine.com",
+  "repository": {
+    "url": "https://github.com/4kcine/4kcine-mcp",
+    "source": "github",
+    "id": "1503756904"
+  },
+  "icons": [
+    {
+      "src": "https://4kcine.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://4kcine.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional when using OAuth 2.1 (CIMD). Otherwise: Bearer <4kcine API key>.",
+          "placeholder": "Bearer 4kc_...",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
